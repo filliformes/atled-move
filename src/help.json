@@ -1,0 +1,138 @@
+{
+  "title": "Atled",
+  "children": [
+    {
+      "title": "About",
+      "lines": [
+        "Atled: the Korg Delta",
+        " DL-50 strings synth",
+        " (1979), modelled",
+        " from its service",
+        " manual.",
+        "Paraphonic: every key",
+        " sounds, one filter",
+        " and one envelope for",
+        " the synth section.",
+        "No velocity, like the",
+        " original. CC64 = hold."
+      ]
+    },
+    {
+      "title": "Main",
+      "lines": [
+        "Cutoff Freq,",
+        " Resonance, EG Depth,",
+        " Attack, Release,",
+        " Synthesizer, Strings,",
+        " Str Attack.",
+        "Jog: Signal Gen, VCF,",
+        " Envelope, Strings,",
+        " Joystick / MG, Patch."
+      ]
+    },
+    {
+      "title": "Signal Gen",
+      "lines": [
+        "16' 8' 4' 2' and White",
+        " Noise levels.",
+        "Octave Normal / Up.",
+        "Tune in cents.",
+        "Filter Mode Lowpass",
+        " or Bandpass."
+      ]
+    },
+    {
+      "title": "VCF",
+      "lines": [
+        "Cutoff Freq,",
+        " Resonance.",
+        "EG Depth -5..+5: the",
+        " envelope opens or",
+        " closes the filter.",
+        "KBD Follower Off/On.",
+        "Joy VCF, fcM Depth:",
+        " joystick to cutoff."
+      ]
+    },
+    {
+      "title": "Envelope",
+      "lines": [
+        "Attack, Decay,",
+        " Sustain, Release.",
+        "VCA EG Mode: EG or",
+        " Gate.",
+        "Trigger Mode: Single",
+        " restarts only after",
+        " all keys are up,",
+        " Multiple on each key.",
+        "Synthesizer: level."
+      ]
+    },
+    {
+      "title": "Strings",
+      "lines": [
+        "Oct Balance: 0 = 16',",
+        " 10 = 8'.",
+        "Str Attack, Release,",
+        " Trigger.",
+        "EQ Low / High.",
+        "Strings: level.",
+        "Ens. Width: stereo",
+        " ensemble",
+        " (0 = original)."
+      ]
+    },
+    {
+      "title": "Joystick / MG",
+      "lines": [
+        "The wheels are the",
+        " joystick. Pitch bend:",
+        " pitch and cutoff.",
+        "Mod wheel: MG or noise",
+        " (Patch, Wheel).",
+        "FM / fcM Depth: how",
+        " far.",
+        "Joy SG / Joy VCF pick",
+        " the destinations.",
+        "Vibrato Depth,",
+        " MG Speed.",
+        "Vib Delay: board of",
+        " later units.",
+        "Key Delay: 7 ms, as",
+        " on the original."
+      ]
+    },
+    {
+      "title": "Patch",
+      "lines": [
+        "Patch, Random, Init.",
+        "Volume, Synthesizer,",
+        " Strings.",
+        "Drift: slow wander of",
+        " the master clock",
+        " (0 = original).",
+        "Wheel: mod wheel sends",
+        " MG or Noise.",
+        "Loading a patch keeps",
+        " Volume, Tune, Width,",
+        " Drift and Wheel."
+      ]
+    },
+    {
+      "title": "Tips",
+      "lines": [
+        "Wrong notes? Check",
+        " the slot's Transpose",
+        " in Slot Settings.",
+        "Each note is softer",
+        " in a chord, as on",
+        " the real one.",
+        "Full strings: Oct",
+        " Balance 5, Str",
+        " Release 5.",
+        "The filter does not",
+        " self-oscillate."
+      ]
+    }
+  ]
+}

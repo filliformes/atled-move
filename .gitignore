@@ -1,0 +1,9 @@
+dist/
+build/
+*.o
+*.so
+reference/
+__pycache__/
+*.mp4
+*.pdf
+demo/
